@@ -1,4 +1,5 @@
-# Master_thesis
+# Master thesis
+## Abstract
 The accurate description of open quantum systems is a central challenge
 in quantum physics, particularly in regimes where environmental effects
 cannot be neglected.
